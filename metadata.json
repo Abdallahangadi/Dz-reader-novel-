@@ -1,0 +1,8 @@
+{
+  "name": "DZ Novel Reader",
+  "description": "Tachiyomi-inspired light novel and web novel reader with offline reading, chapter caching, bilingual translation, customizable typography, and library tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
